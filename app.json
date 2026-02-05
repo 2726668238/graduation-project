@@ -1,0 +1,64 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/my/my",
+    "pages/orders/orders",
+    "pages/orderDetail/orderDetail",
+    "pages/publish/publish",
+    "pages/runner/runner",
+    "pages/login/login", 
+    "pages/addressSelect/addressSelect",
+    "pages/example/example"
+  ],
+  "window": {
+    "backgroundTextStyle": "light",
+    "navigationBarBackgroundColor": "#fff",
+    "navigationBarTitleText": "校园快递代取",
+    "navigationBarTextStyle": "black"
+  },
+  "tabBar": {
+    "color": "#999999",
+    "selectedColor": "#07c160",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页",
+        "iconPath": "/images/tab-home.png",
+        "selectedIconPath": "/images/tab-home-active.png"
+      },
+      {
+        "pagePath": "pages/orders/orders",
+        "text": "订单",
+        "iconPath": "/images/tab-order.png",
+        "selectedIconPath": "/images/tab-order-active.png"
+      },
+      {
+        "pagePath": "pages/runner/runner",
+        "text": "配送",
+        "iconPath": "/images/tab-runner.png",
+        "selectedIconPath": "/images/tab-runner-active.png"
+      },
+      {
+        "pagePath": "pages/my/my",
+        "text": "我的",
+        "iconPath": "/images/tab-my.png",
+        "selectedIconPath": "/images/tab-my-active.png"
+      }
+    ]
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "你的位置信息将用于小程序位置接口的效果展示"
+    }
+  },
+  "requiredPrivateInfos": [
+    "getLocation",
+    "chooseLocation"
+  ],
+  "sitemapLocation": "sitemap.json",
+  "useExtendedLib": {
+    "weui": true
+  }
+}
